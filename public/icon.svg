@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071120" />
+      <stop offset="100%" stop-color="#0E1E38" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="50%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Background rounded squircle with safe padding for maskable icons -->
+  <rect width="512" height="512" rx="108" fill="url(#bgGradient)" />
+
+  <!-- Subtle Architectural Blueprint Grid in Center -->
+  <g opacity="0.12" stroke="#D97706" stroke-width="1.5">
+    <line x1="96" y1="96" x2="416" y2="96" />
+    <line x1="96" y1="176" x2="416" y2="176" />
+    <line x1="96" y1="256" x2="416" y2="256" />
+    <line x1="96" y1="336" x2="416" y2="336" />
+    <line x1="96" y1="416" x2="416" y2="416" />
+    
+    <line x1="96" y1="96" x2="96" y2="416" />
+    <line x1="176" y1="96" x2="176" y2="416" />
+    <line x1="256" y1="96" x2="256" y2="416" />
+    <line x1="336" y1="96" x2="336" y2="416" />
+    <line x1="416" y1="96" x2="416" y2="416" />
+    <circle cx="256" cy="256" r="160" fill="none" stroke-dasharray="4,6" />
+  </g>
+
+  <!-- Golden Architectural Emblem: Monogram 'A' Tower with Construction Truss -->
+  <g filter="url(#shadow)" transform="translate(0, -6)">
+    <!-- Main A-Frame Pylons -->
+    <path d="M 256 100 L 368 340 L 324 340 L 256 195 L 188 340 L 144 340 Z" fill="url(#goldGrad)" />
+    
+    <!-- Inner Crossbeam / Tie Beam -->
+    <polygon points="196,270 316,270 304,296 208,296" fill="url(#silverGrad)" />
+    
+    <!-- Engineering Plummet & Truss Accent -->
+    <polygon points="256,155 272,192 240,192" fill="#FFFFFF" />
+    <line x1="256" y1="192" x2="256" y2="270" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round" />
+    
+    <!-- Foundation Bed Plate -->
+    <rect x="130" y="348" width="252" height="12" rx="4" fill="url(#goldGrad)" />
+    <rect x="110" y="364" width="292" height="6" rx="3" fill="url(#silverGrad)" opacity="0.8" />
+  </g>
+
+  <!-- Typography: AARON CONSTRUCTIONS -->
+  <text x="256" y="416" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="800" font-size="28" fill="#F8FAFC" letter-spacing="4">AARON</text>
+  <text x="256" y="442" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="13" fill="#D97706" letter-spacing="3.5">CONSTRUCTIONS</text>
+</svg>
